@@ -499,3 +499,12 @@ import Pnp.Karp.IsoTreeVerD
 import Pnp.Karp.IsoTreeVerE
 import Pnp.Karp.IsoTreeNP
 import Pnp.Karp.IsoTreeNPC
+import Pnp.Karp.OneInThree
+import Pnp.Karp.OneInThreeRedRow
+import Pnp.Karp.OneInThreeRed
+import Pnp.Karp.OneInThreeProgA
+import Pnp.Karp.OneInThreeProg
+import Pnp.Karp.OneInThreeVer
+import Pnp.Karp.OneInThreeVerB
+import Pnp.Karp.OneInThreeNP
+import Pnp.Karp.OneInThreeNPC
