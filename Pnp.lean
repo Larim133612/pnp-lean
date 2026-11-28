@@ -456,3 +456,11 @@ import Pnp.Karp.DegTreeVerC
 import Pnp.Karp.DegTreeVerD
 import Pnp.Karp.DegTreeNP
 import Pnp.Karp.DegTreeNPC
+import Pnp.Karp.TestColl
+import Pnp.Karp.TestCollRed
+import Pnp.Karp.TestCollProg
+import Pnp.Karp.TestCollVer
+import Pnp.Karp.TestCollVerB
+import Pnp.Karp.TestCollNP
+import Pnp.Karp.TestCollNPC
+import Pnp.Karp.MultiProc
