@@ -429,3 +429,11 @@ import Pnp.Karp.KernelVer
 import Pnp.Karp.KernelNP
 import Pnp.Karp.KernelNPC
 import Pnp.Karp.BipSub
+import Pnp.Karp.MinCutB
+import Pnp.Karp.MinCutBRed
+import Pnp.Karp.MinCutBProgA
+import Pnp.Karp.MinCutBProg
+import Pnp.Karp.MinCutBVer
+import Pnp.Karp.MinCutBVerA
+import Pnp.Karp.MinCutBNP
+import Pnp.Karp.MinCutBNPC
