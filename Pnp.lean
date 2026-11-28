@@ -356,3 +356,12 @@ import Pnp.Karp.WCTProg
 import Pnp.Karp.WCTVerA
 import Pnp.Karp.WCTNP
 import Pnp.Karp.WCTNPC
+import Pnp.Karp.WTard
+import Pnp.Karp.WTardRedA
+import Pnp.Karp.WTardRed
+import Pnp.Karp.WTardProgA
+import Pnp.Karp.WTardProg
+import Pnp.Karp.WTardVer
+import Pnp.Karp.WTardVerA
+import Pnp.Karp.WTardNP
+import Pnp.Karp.WTardNPC
