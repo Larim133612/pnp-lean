@@ -477,3 +477,15 @@ import Pnp.Karp.MaxLeafVerB
 import Pnp.Karp.MaxLeafVerC
 import Pnp.Karp.MaxLeafNP
 import Pnp.Karp.MaxLeafNPC
+import Pnp.Karp.PathForb
+import Pnp.Karp.PathForbRed
+import Pnp.Karp.PathForbProgA
+import Pnp.Karp.PathForbProgB
+import Pnp.Karp.PathForbProgC
+import Pnp.Karp.PathForbProgD
+import Pnp.Karp.PathForbProg
+import Pnp.Karp.PathForbVerA
+import Pnp.Karp.PathForbVerB
+import Pnp.Karp.PathForbVerC
+import Pnp.Karp.PathForbNP
+import Pnp.Karp.PathForbNPC
