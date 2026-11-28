@@ -428,3 +428,4 @@ import Pnp.Karp.KernelProg
 import Pnp.Karp.KernelVer
 import Pnp.Karp.KernelNP
 import Pnp.Karp.KernelNPC
+import Pnp.Karp.BipSub
