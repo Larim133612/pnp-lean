@@ -489,3 +489,13 @@ import Pnp.Karp.PathForbVerB
 import Pnp.Karp.PathForbVerC
 import Pnp.Karp.PathForbNP
 import Pnp.Karp.PathForbNPC
+import Pnp.Karp.IsoTree
+import Pnp.Karp.IsoTreeRed
+import Pnp.Karp.IsoTreeProg
+import Pnp.Karp.IsoTreeVer
+import Pnp.Karp.IsoTreeVerB
+import Pnp.Karp.IsoTreeVerC
+import Pnp.Karp.IsoTreeVerD
+import Pnp.Karp.IsoTreeVerE
+import Pnp.Karp.IsoTreeNP
+import Pnp.Karp.IsoTreeNPC
