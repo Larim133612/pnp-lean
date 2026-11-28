@@ -335,3 +335,10 @@ import Pnp.Karp.NumTSProg
 import Pnp.Karp.NumTSVer
 import Pnp.Karp.NumTSNP
 import Pnp.Karp.NumTSNPC
+import Pnp.Karp.MinSumSq
+import Pnp.Karp.MinSumSqRed
+import Pnp.Karp.MinSumSqProgA
+import Pnp.Karp.MinSumSqProg
+import Pnp.Karp.MinSumSqVer
+import Pnp.Karp.MinSumSqNP
+import Pnp.Karp.MinSumSqNPC
