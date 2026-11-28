@@ -447,3 +447,12 @@ import Pnp.Karp.LongestVerPB
 import Pnp.Karp.LongestVerP
 import Pnp.Karp.LongestNP
 import Pnp.Karp.LongestNPC
+import Pnp.Karp.DegTree
+import Pnp.Karp.DegTreeRed
+import Pnp.Karp.DegTreeProg
+import Pnp.Karp.DegTreeVer
+import Pnp.Karp.DegTreeVerB
+import Pnp.Karp.DegTreeVerC
+import Pnp.Karp.DegTreeVerD
+import Pnp.Karp.DegTreeNP
+import Pnp.Karp.DegTreeNPC
