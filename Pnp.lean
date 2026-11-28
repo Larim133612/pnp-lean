@@ -365,3 +365,17 @@ import Pnp.Karp.WTardVer
 import Pnp.Karp.WTardVerA
 import Pnp.Karp.WTardNP
 import Pnp.Karp.WTardNPC
+import Pnp.Karp.PartTri
+import Pnp.Karp.PartTriRedA
+import Pnp.Karp.PartTriRedB
+import Pnp.Karp.PartTriRedC
+import Pnp.Karp.PartTriRedD
+import Pnp.Karp.PartTriRedE
+import Pnp.Karp.PartTriRed
+import Pnp.Karp.PartTriProgA
+import Pnp.Karp.PartTriProgB
+import Pnp.Karp.PartTriProg
+import Pnp.Karp.PartTriVerA
+import Pnp.Karp.PartTriVer
+import Pnp.Karp.PartTriNP
+import Pnp.Karp.PartTriNPC
