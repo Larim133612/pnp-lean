@@ -342,3 +342,9 @@ import Pnp.Karp.MinSumSqProg
 import Pnp.Karp.MinSumSqVer
 import Pnp.Karp.MinSumSqNP
 import Pnp.Karp.MinSumSqNPC
+import Pnp.Karp.RCS
+import Pnp.Karp.RCSRed
+import Pnp.Karp.RCSProg
+import Pnp.Karp.RCSVer
+import Pnp.Karp.RCSNP
+import Pnp.Karp.RCSNPC
