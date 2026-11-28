@@ -389,3 +389,10 @@ import Pnp.Karp.FlowShopVer
 import Pnp.Karp.FlowShopVerA
 import Pnp.Karp.FlowShopNP
 import Pnp.Karp.FlowShopNPC
+import Pnp.Karp.SubIso
+import Pnp.Karp.SubIsoRed
+import Pnp.Karp.SubIsoProg
+import Pnp.Karp.SubIsoVer
+import Pnp.Karp.SubIsoVerA
+import Pnp.Karp.SubIsoNP
+import Pnp.Karp.SubIsoNPC
