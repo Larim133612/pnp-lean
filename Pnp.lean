@@ -437,3 +437,13 @@ import Pnp.Karp.MinCutBVer
 import Pnp.Karp.MinCutBVerA
 import Pnp.Karp.MinCutBNP
 import Pnp.Karp.MinCutBNPC
+import Pnp.Karp.Longest
+import Pnp.Karp.LongestRed
+import Pnp.Karp.LongestProg
+import Pnp.Karp.LongestVerA
+import Pnp.Karp.LongestVerC
+import Pnp.Karp.LongestVerPA
+import Pnp.Karp.LongestVerPB
+import Pnp.Karp.LongestVerP
+import Pnp.Karp.LongestNP
+import Pnp.Karp.LongestNPC
