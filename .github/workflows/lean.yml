@@ -182,6 +182,8 @@ jobs:
           #print axioms Pnp.Karp.NonTaut.nt_np_complete
           #print axioms Pnp.Karp.MaxLeaf.ml_np_complete
           #print axioms Pnp.Karp.PathForb.pf_np_complete
+          #print axioms Pnp.Karp.IsoTree.ist_np_complete
+          #print axioms Pnp.Karp.OneInThree.oi_np_complete
           LEAN
           lake env lean /tmp/Axioms.lean | tee /tmp/axioms.txt
           if grep -v -E 'propext|Classical.choice|Quot.sound' /tmp/axioms.txt | grep -q 'depends on axioms'; then exit 1; fi
