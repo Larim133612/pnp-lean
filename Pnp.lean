@@ -328,3 +328,10 @@ import Pnp.Karp.NumDMVer
 import Pnp.Karp.NumDMNPA
 import Pnp.Karp.NumDMNP
 import Pnp.Karp.NumDMNPC
+import Pnp.Karp.NumTS
+import Pnp.Karp.NumTSRed
+import Pnp.Karp.NumTSProgA
+import Pnp.Karp.NumTSProg
+import Pnp.Karp.NumTSVer
+import Pnp.Karp.NumTSNP
+import Pnp.Karp.NumTSNPC
