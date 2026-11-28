@@ -464,3 +464,16 @@ import Pnp.Karp.TestCollVerB
 import Pnp.Karp.TestCollNP
 import Pnp.Karp.TestCollNPC
 import Pnp.Karp.MultiProc
+import Pnp.Karp.NonTaut
+import Pnp.Karp.NonTautRed
+import Pnp.Karp.NonTautProg
+import Pnp.Karp.NonTautNP
+import Pnp.Karp.NonTautNPC
+import Pnp.Karp.MaxLeaf
+import Pnp.Karp.MaxLeafRed
+import Pnp.Karp.MaxLeafProg
+import Pnp.Karp.MaxLeafVer
+import Pnp.Karp.MaxLeafVerB
+import Pnp.Karp.MaxLeafVerC
+import Pnp.Karp.MaxLeafNP
+import Pnp.Karp.MaxLeafNPC
