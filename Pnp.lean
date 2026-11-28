@@ -315,3 +315,16 @@ import Pnp.Karp.SeqRDProg
 import Pnp.Karp.SeqRDVer
 import Pnp.Karp.SeqRDNP
 import Pnp.Karp.SeqRDNPC
+import Pnp.Karp.NumDM
+import Pnp.Karp.NumDMRedA
+import Pnp.Karp.NumDMRed
+import Pnp.Karp.NumDMProgA
+import Pnp.Karp.NumDMProgB
+import Pnp.Karp.NumDMProgEq
+import Pnp.Karp.NumDMProg
+import Pnp.Karp.NumDMVerA
+import Pnp.Karp.NumDMVerB
+import Pnp.Karp.NumDMVer
+import Pnp.Karp.NumDMNPA
+import Pnp.Karp.NumDMNP
+import Pnp.Karp.NumDMNPC
