@@ -348,3 +348,11 @@ import Pnp.Karp.RCSProg
 import Pnp.Karp.RCSVer
 import Pnp.Karp.RCSNP
 import Pnp.Karp.RCSNPC
+import Pnp.Karp.WCT
+import Pnp.Karp.WCTLB
+import Pnp.Karp.WCTRed
+import Pnp.Karp.WCTProgA
+import Pnp.Karp.WCTProg
+import Pnp.Karp.WCTVerA
+import Pnp.Karp.WCTNP
+import Pnp.Karp.WCTNPC
