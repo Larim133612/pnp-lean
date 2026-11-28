@@ -379,3 +379,13 @@ import Pnp.Karp.PartTriVerA
 import Pnp.Karp.PartTriVer
 import Pnp.Karp.PartTriNP
 import Pnp.Karp.PartTriNPC
+import Pnp.Karp.FlowShop
+import Pnp.Karp.FlowShopRedA
+import Pnp.Karp.FlowShopRedB
+import Pnp.Karp.FlowShopRed
+import Pnp.Karp.FlowShopProgA
+import Pnp.Karp.FlowShopProg
+import Pnp.Karp.FlowShopVer
+import Pnp.Karp.FlowShopVerA
+import Pnp.Karp.FlowShopNP
+import Pnp.Karp.FlowShopNPC
