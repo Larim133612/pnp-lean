@@ -210,6 +210,7 @@ jobs:
           #print axioms Pnp.Karp.OCT.oct_np_complete
           #print axioms Pnp.Karp.POKnap.pok_np_complete
           #print axioms Pnp.Karp.Sat3Occ.s3o_np_complete
+          #print axioms Pnp.Karp.MinKey.mk_np_complete
           LEAN
           lake env lean /tmp/Axioms.lean | tee /tmp/axioms.txt
           if grep -v -E 'propext|Classical.choice|Quot.sound' /tmp/axioms.txt | grep -q 'depends on axioms'; then exit 1; fi

@@ -783,3 +783,15 @@ import Pnp.Karp.Sat3OccProg
 import Pnp.Karp.Sat3OccVerA
 import Pnp.Karp.Sat3OccNP
 import Pnp.Karp.Sat3OccNPC
+import Pnp.Karp.MinKey
+import Pnp.Karp.MinKeyRed
+import Pnp.Karp.MinKeyProgA
+import Pnp.Karp.MinKeyProgB
+import Pnp.Karp.MinKeyProgC
+import Pnp.Karp.MinKeyProg
+import Pnp.Karp.MinKeyVerA
+import Pnp.Karp.MinKeyVerB
+import Pnp.Karp.MinKeyVerC
+import Pnp.Karp.MinKeyVerD
+import Pnp.Karp.MinKeyNP
+import Pnp.Karp.MinKeyNPC
