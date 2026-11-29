@@ -525,3 +525,14 @@ import Pnp.Karp.DisjPathsVerC
 import Pnp.Karp.DisjPathsVerD
 import Pnp.Karp.DisjPathsNP
 import Pnp.Karp.DisjPathsNPC
+import Pnp.Karp.MinEqDi
+import Pnp.Karp.MinEqDiRed
+import Pnp.Karp.MinEqDiProg
+import Pnp.Karp.MinEqDiVerA
+import Pnp.Karp.MinEqDiVerB
+import Pnp.Karp.MinEqDiVerC
+import Pnp.Karp.MinEqDiVerD
+import Pnp.Karp.MinEqDiVerE
+import Pnp.Karp.MinEqDiVerF
+import Pnp.Karp.MinEqDiNP
+import Pnp.Karp.MinEqDiNPC
