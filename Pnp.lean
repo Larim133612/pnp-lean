@@ -795,3 +795,13 @@ import Pnp.Karp.MinKeyVerC
 import Pnp.Karp.MinKeyVerD
 import Pnp.Karp.MinKeyNP
 import Pnp.Karp.MinKeyNPC
+import Pnp.Karp.QAP
+import Pnp.Karp.QAPRed
+import Pnp.Karp.QAPProgA
+import Pnp.Karp.QAPProg
+import Pnp.Karp.QAPVer
+import Pnp.Karp.QAPVerA
+import Pnp.Karp.QAPVerB
+import Pnp.Karp.QAPVerC
+import Pnp.Karp.QAPNP
+import Pnp.Karp.QAPNPC
