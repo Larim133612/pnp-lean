@@ -622,3 +622,6 @@ import Pnp.Karp.GraphPartVerD
 import Pnp.Karp.GraphPartVer
 import Pnp.Karp.GraphPartNP
 import Pnp.Karp.GraphPartNPC
+import Pnp.Karp.Mono3
+import Pnp.Karp.Mono3NP
+import Pnp.Karp.Mono3NPC
