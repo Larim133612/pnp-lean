@@ -805,3 +805,12 @@ import Pnp.Karp.QAPVerB
 import Pnp.Karp.QAPVerC
 import Pnp.Karp.QAPNP
 import Pnp.Karp.QAPNPC
+import Pnp.Karp.MTsp
+import Pnp.Karp.MTspRed
+import Pnp.Karp.MTspProgA
+import Pnp.Karp.MTspProg
+import Pnp.Karp.MTspVerA
+import Pnp.Karp.MTspVerB
+import Pnp.Karp.MTspVerC
+import Pnp.Karp.MTspNP
+import Pnp.Karp.MTspNPC
