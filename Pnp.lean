@@ -687,3 +687,10 @@ import Pnp.Karp.HitStrVerA
 import Pnp.Karp.HitStrVerB
 import Pnp.Karp.HitStrNP
 import Pnp.Karp.HitStrNPC
+import Pnp.Karp.IndSubIso
+import Pnp.Karp.IndSubIsoRed
+import Pnp.Karp.IndSubIsoVer
+import Pnp.Karp.IndSubIsoVerA
+import Pnp.Karp.IndSubIsoVerB
+import Pnp.Karp.IndSubIsoNP
+import Pnp.Karp.IndSubIsoNPC
