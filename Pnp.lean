@@ -750,3 +750,9 @@ import Pnp.Karp.MonoOITVer
 import Pnp.Karp.MonoOITVerB
 import Pnp.Karp.MonoOITNP
 import Pnp.Karp.MonoOITNPC
+import Pnp.Karp.BTsp
+import Pnp.Karp.BTspRed
+import Pnp.Karp.BTspVer
+import Pnp.Karp.BTspVerB
+import Pnp.Karp.BTspNP
+import Pnp.Karp.BTspNPC
