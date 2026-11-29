@@ -870,3 +870,10 @@ import Pnp.Karp.BipDSVerA
 import Pnp.Karp.BipDSVerB
 import Pnp.Karp.BipDSNP
 import Pnp.Karp.BipDSNPC
+import Pnp.Karp.TotDS
+import Pnp.Karp.TotDSRed
+import Pnp.Karp.TotDSProgA
+import Pnp.Karp.TotDSProg
+import Pnp.Karp.TotDSVerA
+import Pnp.Karp.TotDSNP
+import Pnp.Karp.TotDSNPC
