@@ -836,3 +836,13 @@ import Pnp.Karp.BipHamVerA
 import Pnp.Karp.BipHamVerB
 import Pnp.Karp.BipHamNP
 import Pnp.Karp.BipHamNPC
+import Pnp.Karp.TFIS
+import Pnp.Karp.TFISRedA
+import Pnp.Karp.TFISRed
+import Pnp.Karp.TFISProgA
+import Pnp.Karp.TFISProgB
+import Pnp.Karp.TFISProg
+import Pnp.Karp.TFISVerA
+import Pnp.Karp.TFISVerB
+import Pnp.Karp.TFISNP
+import Pnp.Karp.TFISNPC
