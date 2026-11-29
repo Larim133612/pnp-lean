@@ -756,3 +756,9 @@ import Pnp.Karp.BTspVer
 import Pnp.Karp.BTspVerB
 import Pnp.Karp.BTspNP
 import Pnp.Karp.BTspNPC
+import Pnp.Karp.OCT
+import Pnp.Karp.OCTRed
+import Pnp.Karp.OCTVerA
+import Pnp.Karp.OCTVerB
+import Pnp.Karp.OCTNP
+import Pnp.Karp.OCTNPC
