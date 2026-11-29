@@ -694,3 +694,11 @@ import Pnp.Karp.IndSubIsoVerA
 import Pnp.Karp.IndSubIsoVerB
 import Pnp.Karp.IndSubIsoNP
 import Pnp.Karp.IndSubIsoNPC
+import Pnp.Karp.GraphHom
+import Pnp.Karp.GraphHomRed
+import Pnp.Karp.GraphHomProg
+import Pnp.Karp.GraphHomVerA
+import Pnp.Karp.GraphHomVerB
+import Pnp.Karp.GraphHomVerC
+import Pnp.Karp.GraphHomNP
+import Pnp.Karp.GraphHomNPC
