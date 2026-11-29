@@ -932,3 +932,13 @@ import Pnp.Karp.IndMatchVerC
 import Pnp.Karp.IndMatchVerD
 import Pnp.Karp.IndMatchNP
 import Pnp.Karp.IndMatchNPC
+import Pnp.Karp.ConnVC
+import Pnp.Karp.ConnVCRed
+import Pnp.Karp.ConnVCProgA
+import Pnp.Karp.ConnVCProg
+import Pnp.Karp.ConnVCVerA
+import Pnp.Karp.ConnVCVerB
+import Pnp.Karp.ConnVCVerC
+import Pnp.Karp.ConnVCVerD
+import Pnp.Karp.ConnVCNP
+import Pnp.Karp.ConnVCNPC
