@@ -971,3 +971,10 @@ import Pnp.Karp.ConnDSVerC
 import Pnp.Karp.ConnDSVerD
 import Pnp.Karp.ConnDSNP
 import Pnp.Karp.ConnDSNPC
+import Pnp.Karp.SetCover3
+import Pnp.Karp.SetCover3Red
+import Pnp.Karp.SetCover3Prog
+import Pnp.Karp.SetCover3VerA
+import Pnp.Karp.SetCover3VerB
+import Pnp.Karp.SetCover3NP
+import Pnp.Karp.SetCover3NPC
