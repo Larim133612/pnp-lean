@@ -741,3 +741,12 @@ import Pnp.Karp.BiConnVerF
 import Pnp.Karp.BiConnVerG
 import Pnp.Karp.BiConnNP
 import Pnp.Karp.BiConnNPC
+import Pnp.Karp.MonoOIT
+import Pnp.Karp.MonoOITRedA
+import Pnp.Karp.MonoOITRed
+import Pnp.Karp.MonoOITProgA
+import Pnp.Karp.MonoOITProg
+import Pnp.Karp.MonoOITVer
+import Pnp.Karp.MonoOITVerB
+import Pnp.Karp.MonoOITNP
+import Pnp.Karp.MonoOITNPC
