@@ -231,6 +231,9 @@ jobs:
           #print axioms Pnp.Karp.TFVC.tfvc_np_complete
           #print axioms Pnp.Karp.ConnDS.cds_np_complete
           #print axioms Pnp.Karp.SetCover3.s3c_np_complete
+          #print axioms Pnp.Karp.BipCDS.bcds_np_complete
+          #print axioms Pnp.Karp.SplitCDS.scds_np_complete
+          #print axioms Pnp.Karp.SetPack3.s3p_np_complete
           LEAN
           lake env lean /tmp/Axioms.lean | tee /tmp/axioms.txt
           if grep -v -E 'propext|Classical.choice|Quot.sound' /tmp/axioms.txt | grep -q 'depends on axioms'; then exit 1; fi
