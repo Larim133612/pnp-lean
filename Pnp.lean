@@ -814,3 +814,15 @@ import Pnp.Karp.MTspVerB
 import Pnp.Karp.MTspVerC
 import Pnp.Karp.MTspNP
 import Pnp.Karp.MTspNPC
+import Pnp.Karp.RPP
+import Pnp.Karp.RPPRedA
+import Pnp.Karp.RPPRedB
+import Pnp.Karp.RPPRed
+import Pnp.Karp.RPPProgA
+import Pnp.Karp.RPPProgB
+import Pnp.Karp.RPPProg
+import Pnp.Karp.RPPVerA
+import Pnp.Karp.RPPVerB
+import Pnp.Karp.RPPVerC
+import Pnp.Karp.RPPNP
+import Pnp.Karp.RPPNPC
