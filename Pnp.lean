@@ -580,3 +580,16 @@ import Pnp.Karp.BalBipProg
 import Pnp.Karp.BalBipVer
 import Pnp.Karp.BalBipNP
 import Pnp.Karp.BalBipNPC
+import Pnp.Karp.Domatic
+import Pnp.Karp.DomaticRedA
+import Pnp.Karp.DomaticRedB
+import Pnp.Karp.DomaticRed
+import Pnp.Karp.DomaticProgA
+import Pnp.Karp.DomaticProgB
+import Pnp.Karp.DomaticProgC
+import Pnp.Karp.DomaticProgD
+import Pnp.Karp.DomaticProg
+import Pnp.Karp.DomaticVerA
+import Pnp.Karp.DomaticVer
+import Pnp.Karp.DomaticNP
+import Pnp.Karp.DomaticNPC
