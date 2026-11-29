@@ -960,3 +960,14 @@ import Pnp.Karp.TFVCProgA
 import Pnp.Karp.TFVCProg
 import Pnp.Karp.TFVCNP
 import Pnp.Karp.TFVCNPC
+import Pnp.Karp.ConnDS
+import Pnp.Karp.ConnDSRed
+import Pnp.Karp.ConnDSProgA
+import Pnp.Karp.ConnDSProgB
+import Pnp.Karp.ConnDSProg
+import Pnp.Karp.ConnDSVerA
+import Pnp.Karp.ConnDSVerB
+import Pnp.Karp.ConnDSVerC
+import Pnp.Karp.ConnDSVerD
+import Pnp.Karp.ConnDSNP
+import Pnp.Karp.ConnDSNPC
