@@ -724,3 +724,8 @@ import Pnp.Karp.UFVSVerB
 import Pnp.Karp.UFVSVerC
 import Pnp.Karp.UFVSNP
 import Pnp.Karp.UFVSNPC
+import Pnp.Karp.IndDom
+import Pnp.Karp.IndDomRed
+import Pnp.Karp.IndDomVer
+import Pnp.Karp.IndDomNP
+import Pnp.Karp.IndDomNPC
