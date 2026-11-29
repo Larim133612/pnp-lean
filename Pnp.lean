@@ -556,3 +556,14 @@ import Pnp.Karp.ShortWtVerE
 import Pnp.Karp.ShortWtVerF
 import Pnp.Karp.ShortWtNP
 import Pnp.Karp.ShortWtNPC
+import Pnp.Karp.PathPart
+import Pnp.Karp.PathPartRedA
+import Pnp.Karp.PathPartRedB
+import Pnp.Karp.PathPartRedC
+import Pnp.Karp.PathPartRed
+import Pnp.Karp.PathPartProgB
+import Pnp.Karp.PathPartProg
+import Pnp.Karp.PathPartVer
+import Pnp.Karp.PathPartVerA
+import Pnp.Karp.PathPartNP
+import Pnp.Karp.PathPartNPC
