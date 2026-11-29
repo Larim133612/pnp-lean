@@ -954,3 +954,9 @@ import Pnp.Karp.BipTDSProg
 import Pnp.Karp.BipTDSVerA
 import Pnp.Karp.BipTDSNP
 import Pnp.Karp.BipTDSNPC
+import Pnp.Karp.TFVC
+import Pnp.Karp.TFVCRed
+import Pnp.Karp.TFVCProgA
+import Pnp.Karp.TFVCProg
+import Pnp.Karp.TFVCNP
+import Pnp.Karp.TFVCNPC
