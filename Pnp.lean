@@ -826,3 +826,13 @@ import Pnp.Karp.RPPVerB
 import Pnp.Karp.RPPVerC
 import Pnp.Karp.RPPNP
 import Pnp.Karp.RPPNPC
+import Pnp.Karp.BipHam
+import Pnp.Karp.BipHamRedA
+import Pnp.Karp.BipHamRed
+import Pnp.Karp.BipHamProgA
+import Pnp.Karp.BipHamProgB
+import Pnp.Karp.BipHamProg
+import Pnp.Karp.BipHamVerA
+import Pnp.Karp.BipHamVerB
+import Pnp.Karp.BipHamNP
+import Pnp.Karp.BipHamNPC
