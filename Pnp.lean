@@ -593,3 +593,15 @@ import Pnp.Karp.DomaticVerA
 import Pnp.Karp.DomaticVer
 import Pnp.Karp.DomaticNP
 import Pnp.Karp.DomaticNPC
+import Pnp.Karp.OpenShop
+import Pnp.Karp.OpenShopRedA
+import Pnp.Karp.OpenShopRed
+import Pnp.Karp.OpenShopProgA
+import Pnp.Karp.OpenShopProg
+import Pnp.Karp.OpenShopVerA
+import Pnp.Karp.OpenShopVerB
+import Pnp.Karp.OpenShopVerC
+import Pnp.Karp.OpenShopVerD
+import Pnp.Karp.OpenShopVerE
+import Pnp.Karp.OpenShopNP
+import Pnp.Karp.OpenShopNPC
