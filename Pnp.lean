@@ -942,3 +942,15 @@ import Pnp.Karp.ConnVCVerC
 import Pnp.Karp.ConnVCVerD
 import Pnp.Karp.ConnVCNP
 import Pnp.Karp.ConnVCNPC
+import Pnp.Karp.BipHPath
+import Pnp.Karp.BipHPathRed
+import Pnp.Karp.BipHPathProg
+import Pnp.Karp.BipHPathVerA
+import Pnp.Karp.BipHPathNP
+import Pnp.Karp.BipHPathNPC
+import Pnp.Karp.BipTDS
+import Pnp.Karp.BipTDSRed
+import Pnp.Karp.BipTDSProg
+import Pnp.Karp.BipTDSVerA
+import Pnp.Karp.BipTDSNP
+import Pnp.Karp.BipTDSNPC
